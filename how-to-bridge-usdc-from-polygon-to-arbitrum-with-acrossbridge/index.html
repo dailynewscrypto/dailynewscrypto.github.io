@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridge USDC from Polygon to Arbitrum with Acrossbridge</title>
+<meta name="description" content="Bridge native USDC from Polygon to Arbitrum by approving the token, depositing it, and checking the fill on Arbiscan.">
+<link rel="canonical" href="https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#e9f1ec">
+<meta name="author" content="Crypto Daybook Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Daybook">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to bridge USDC from Polygon to Arbitrum with Acrossbridge">
+<meta property="og:description" content="Bridge native USDC from Polygon to Arbitrum by approving the token, depositing it, and checking the fill on Arbiscan.">
+<meta property="og:url" content="https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/">
+<meta property="og:image" content="https://dailynewscrypto.github.io/assets/covers/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to bridge USDC from Polygon to Arbitrum with Acrossbridge"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to bridge USDC from Polygon to Arbitrum with Acrossbridge">
+<meta name="twitter:description" content="Bridge native USDC from Polygon to Arbitrum by approving the token, depositing it, and checking the fill on Arbiscan.">
+<meta property="article:published_time" content="2026-12-05T07:41:40+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s6ae2880e21.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Daybook" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/#webpage",
+      "url": "https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/",
+      "name": "Bridge USDC from Polygon to Arbitrum with Acrossbridge",
+      "isPartOf": {
+        "@id": "https://dailynewscrypto.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/#article",
+      "headline": "How to bridge USDC from Polygon to Arbitrum with Acrossbridge",
+      "isAccessibleForFree": true,
+      "description": "Bridge native USDC from Polygon to Arbitrum by approving the token, depositing it, and checking the fill on Arbiscan.",
+      "datePublished": "2026-12-05T07:41:40+00:00",
+      "dateModified": "2026-12-05T07:41:40+00:00",
+      "url": "https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/",
+      "mainEntityOfPage": {
+        "@id": "https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://dailynewscrypto.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dailynewscrypto.github.io/#org"
+      },
+      "wordCount": 555,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://dailynewscrypto.github.io/assets/covers/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailynewscrypto.github.io/assets/covers/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailynewscrypto.github.io/assets/covers/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dailynewscrypto.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to bridge USDC from Polygon to Arbitrum with Acrossbridge",
+          "item": "https://dailynewscrypto.github.io/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dailynewscrypto.github.io/#org",
+      "name": "Crypto Daybook",
+      "url": "https://dailynewscrypto.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dailynewscrypto.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://dailynewscrypto.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://dailynewscrypto.github.io/editorial-policy/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dailynewscrypto.github.io/#website",
+      "name": "Crypto Daybook",
+      "url": "https://dailynewscrypto.github.io/",
+      "publisher": {
+        "@id": "https://dailynewscrypto.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Crypto Daybook reports daily crypto news: market moves, Bitcoin and Ethereum updates, exchange and protocol developments, regulation and security incidents."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="sf56ed80" href="#main">Skip to the article</a>
+<header class="s39e0586">
+  <div class="s861432f">
+    <div class="s93ae033">
+      <a class="s6f4e1cc" href="/">Crypto Daybook</a>
+      <p class="sd4cb35d">Markets, chains and policy news</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="s861432f se3129bb">
+  <header class="s28ce286">
+    <h1 class="s7dcfdd5">How to bridge USDC from Polygon to Arbitrum with Acrossbridge</h1>
+<p class="s606161b">Bridge native USDC from Polygon to Arbitrum by approving the token, depositing it, and checking the fill on Arbiscan.</p>    <p class="s11d14ed s8088978"><span>Crypto Daybook Newsroom</span><time datetime="2026-12-05T07:41:40+00:00">Dec 5, 2026 · 07:41 UTC</time><span>3 min read</span></p>
+  </header>
+  <figure class="s64c927d">
+    <img fetchpriority="high" class="s4c9fbe7" src="/assets/covers/how-to-bridge-usdc-from-polygon-to-arbitrum-with-acrossbridge.jpg" alt="How to bridge USDC from Polygon to Arbitrum with Acrossbridge" width="1200" height="630">
+  </figure>
+  <div class="s046e6b4">
+    <p>Start with native USDC and POL in your Polygon wallet, then send it through Acrossbridge, an intent-based bridge where a relayer fulfills your request by paying out USDC on Arbitrum. The route is:</p>
+<ul>
+<li>Set Polygon as the source and Arbitrum as the destination.</li>
+<li>Select native USDC, review the quote, approve the token, and confirm the deposit.</li>
+<li>Check the fill transaction on Arbiscan and confirm your Arbitrum balance increased.</li>
+</ul>
+<p>The Across asset bridge takes a Polygon deposit toward native USDC on Arbitrum. Start the transfer there to receive the destination tokens: <a href="https://acrossbridge.dev" rel="noopener">is acrossbridge safe</a>.</p>
+<h2>Which USDC should I bridge from Polygon?</h2>
+<p>Choose Circle’s native USDC, not USDC.e. They are separate tokens with separate contracts. Before selecting USDC, compare the token contract in your wallet with Circle’s official address list for Polygon.</p>
+<p>Keep POL in the wallet for Polygon gas. You need it for both the approval and the deposit. USDC has six decimals, so one USDC equals 1,000,000 base units; wallets usually display the decimal amount.</p>
+<p>Where your funds sit changes the route. With native USDC already in your Polygon wallet, the Across cross-chain bridge sends the request to a relayer for payout on Arbitrum. With funds still on an exchange, an exchange withdrawal may put USDC directly on Arbitrum. The canonical route through Ethereum takes two hops, includes a checkpoint wait, and uses Ethereum gas.</p>
+<h2>How do I send native USDC to Arbitrum?</h2>
+<p>Follow these steps from a wallet that holds native USDC and POL on Polygon, with Arbitrum One added to the wallet:</p>
+<ol>
+<li>Open the Across asset bridge and connect the wallet.</li>
+<li>Set Polygon as the source and Arbitrum as the destination.</li>
+<li>Select native USDC and enter the amount. Match the selected token to Circle’s Polygon contract address.</li>
+<li>Review the quote. Read the amount you will receive and the fee before continuing.</li>
+<li>Approve USDC, then confirm the deposit in your wallet. Keep enough POL for both transactions.</li>
+<li>Open the fill transaction on Arbiscan and confirm that your native USDC balance on Arbitrum rose by the quoted amount.</li>
+</ol>
+<p>In the fill transaction, the USDC transfer may come from an unfamiliar relayer address. That is the normal delivery: the relayer pays out the tokens on Arbitrum, and the fill records that transfer. It is not a stray airdrop. Arbiscan shows the decimal token amount; raw log values use six-decimal base units.</p>
+<p>If native USDC is already in your own Polygon wallet, choose the Across asset bridge: it fits a direct wallet-funded transfer to Arbitrum.</p>
+<h2>Polygon to Arbitrum USDC transfer questions</h2>
+<h3>How long does a Polygon to Arbitrum USDC transfer take?</h3>
+<p>Expect minutes for a relayer fill. The transfer completes when the relayer pays out on Arbitrum; the canonical route through Ethereum includes a checkpoint wait and takes longer.</p>
+<h3>What if I only hold USDC.e on Polygon?</h3>
+<p>USDC.e is a different token from Circle’s native USDC. Swap it to native USDC on Polygon before starting this native-USDC transfer.</p>
+<h3>Can I bridge USDC from Arbitrum back to Polygon the same way?</h3>
+<p>The same kind of wallet-funded transfer can run in reverse when the route supports it: set Arbitrum as the source and Polygon as the destination, then review the quote before depositing.</p>
+<h3>Is there a minimum USDC amount on Acrossbridge?</h3>
+<p>A minimum may depend on the route. Read the amount accepted in the quote before approving USDC.</p>
+  </div>
+  <aside class="s14ccfe2">
+    <h2 class="sdc7f923">More crypto news</h2>
+    <ul class="s57b0b52">
+      <li class="sa662c5b s2d17777">
+<span class="s0021fe5">01</span>        <div class="sdc39f53">
+          <h3 class="s30b9fba"><a href="/why-are-fast-super-bridge-routes-more-expensive-than-native-routes/">Why Are Fast Super Bridge Routes More Expensive Than Native Routes?</a></h3>
+        </div>
+      </li>
+      <li class="sa662c5b s2d17777">
+<span class="s0021fe5">02</span>        <div class="sdc39f53">
+          <h3 class="s30b9fba"><a href="/spookyswap-vs-other-dexs-for-mev-protection-a-practical-comparison/">SpookySwap vs other DEXs for MEV protection: a practical comparison</a></h3>
+        </div>
+      </li>
+      <li class="sa662c5b s2d17777">
+<span class="s0021fe5">03</span>        <div class="sdc39f53">
+          <h3 class="s30b9fba"><a href="/eth-or-weth-for-a-defi-deposit/">ETH or WETH for a DeFi Deposit?</a></h3>
+        </div>
+      </li>
+      <li class="sa662c5b s2d17777">
+<span class="s0021fe5">04</span>        <div class="sdc39f53">
+          <h3 class="s30b9fba"><a href="/circle-and-nse-explore-usdc-and-arc-for-kenya-markets/">Circle and NSE explore USDC and Arc for Kenya markets</a></h3>
+        </div>
+      </li>
+    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="sf38fa11">
+  <div class="s861432f">
+    <div class="s4ff49b9">
+      <p class="s8f52797">Crypto Daybook</p>
+      <nav class="sfffd617" aria-label="Site">
+        <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">About us</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>        </ul>
+      </nav>
+      <p class="saa7726b">Independent reporting. Not investment advice.</p>
+      <p class="s1174894">© 2026 Crypto Daybook</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
